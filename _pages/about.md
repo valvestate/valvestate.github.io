@@ -34,7 +34,7 @@ I am interested in supervising PhD/MSc/BSc students who want to work on (or rela
 
 News
 =====
-+ **Dec 26:** Paper accepted for [AAMAS'27](https://warwick.ac.uk/fac/sci/dcs/aamas2027/).
++ **Dec 26:** Paper accepted for [AAMAS'27](https://warwick.ac.uk/fac/sci/dcs/aamas2027/), preprint [here](https://arxiv.org/abs/2612.37674).
 + **Dec 26:** Paper accepted for [AAAI'27](https://aaai.org/conference/aaai/aaai-27/), preprint [here](https://arxiv.org/abs/2612.20987).
 + **May 26:** Paper accepted for [IJCAI'26](https://2026.ijcai.org/), preprint [here](https://arxiv.org/abs/2605.13077).
 + **April 26:** I am co-chairing [RADICAL 2026](https://sites.google.com/site/radicalconcur) workshop (part of [CONFEST 2026](https://confest-2026.github.io/)); please consider submitting a talk proposal, and hope to see you in Liverpool :-)
